@@ -1,9 +1,13 @@
 # Desenvolvedor Mobile & Desktop
 
+Construo apps em React Native e Expo, desktop com Tauri e Rust, web com React e Next.js, e automações em Python.
+
+> 🇺🇸 Mobile & desktop developer building apps with React Native/Expo, Tauri/Rust and React/Next.js, plus Python automation.
+
 ## Tecnologias & Ferramentas
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,python,prisma,react,firebase,jest,git,androidstudio,postman,nextjs" />
+    <img src="https://skillicons.dev/icons?i=ts,python,cpp,rust,react,nextjs,tauri,fastapi,firebase,tailwind,prisma,jest,git,androidstudio,postman" />
   </a>
 </p>
 
