@@ -4,6 +4,8 @@ Construo apps em React Native e Expo, desktop com Tauri e Rust, web com React e 
 
 > 🇺🇸 Mobile & desktop developer building apps with React Native/Expo, Tauri/Rust and React/Next.js, plus Python automation.
 
+🌌 **Portfólio:** [dlovie.com.br](https://www.dlovie.com.br) — uma viagem em 3D pelos meus projetos.
+
 ## Tecnologias & Ferramentas
 <p align="center">
   <a href="https://skillicons.dev">
@@ -43,6 +45,9 @@ Construo apps em React Native e Expo, desktop com Tauri e Rust, web com React e 
 
 ## Vamos Conectar!
 <p align="left">
+  <a href="https://www.dlovie.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-0b1024?style=for-the-badge&logo=react&logoColor=7dd3fc" alt="Portfólio">
+  </a>
   <a href="https://www.linkedin.com/in/eivold/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
